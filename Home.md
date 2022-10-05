@@ -1,18 +1,22 @@
 Welcome to the ENSE374DATA wiki!
+
 Members of Team Data:
 
 Swarnim Kumar
 Amandip Padda
 Mubarak Abiola Keshiro
 
+
 Heres our GitHub
 
 https://github.com/KeshiroM/ENSE374DATA
 
 
+
 Project Idea:
 
 Creating a web-based platform which will help users/customers to listen to music (specifically with a similar Genre, Artist) according to their personal interests and preference rather than user's history.
+
 
 
 
